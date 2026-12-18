@@ -1,0 +1,9 @@
+﻿store,sku,reason
+A,X03,price
+A,X07,expired
+B,X02,floor
+B,X03,missing_value
+B,X07,missing_approval
+B,X09,duplicate
+C,X00,missing_live
+C,X03,negative
